@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUXE & CUTS | Premium Unisex Salon</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <i class="fa-solid fa-scissors gold-text"></i> LUXE <span>&</span> CUTS
+            </a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About Us</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#stylists" class="nav-link">Stylists</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="#booking" class="btn btn-gold">Book Appointment</a>
+                <div class="hamburger" id="hamburger">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="badge">Luxury Beauty & Hair Lounge</span>
+            <h1>Redefine Your Everyday Style & Confidence</h1>
+            <p>Experience world-class hair styling, skin care & grooming by certified international experts.</p>
+            <div class="hero-btns">
+                <a href="#booking" class="btn btn-gold">Book Slot Now</a>
+                <a href="#services" class="btn btn-outline">Explore Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stat Bar -->
+    <div class="stat-bar">
+        <div class="stat-item">
+            <h3>12,000+</h3>
+            <p>Happy Clients</p>
+        </div>
+        <div class="stat-item">
+            <h3>15+</h3>
+            <p>Master Stylists</p>
+        </div>
+        <div class="stat-item">
+            <h3>4.9★</h3>
+            <p>Google Rating</p>
+        </div>
+        <div class="stat-item">
+            <h3>100%</h3>
+            <p>Organic Products</p>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container grid-2">
+            <div class="about-img-box">
+                <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=800&q=80" alt="Salon Interior">
+                <div class="experience-badge">
+                    <h2>10+</h2>
+                    <p>Years Of Excellence</p>
+                </div>
+            </div>
+            <div class="about-text">
+                <span class="sub-title">WELCOME TO LUXE & CUTS</span>
+                <h2>Where Art Meets Premium Grooming & Hair Care</h2>
+                <p>Hamara salon sirf ek haircut zone nahi, balki ek luxury experience hai. Hum premium international brands (L'Oréal Professionnel, Schwarzkopf, Olaplex) aur advanced styling tools ka use karke aapko har baar ek flawless look dete hain.</p>
+                <ul class="features-list">
+                    <li><i class="fa-solid fa-circle-check"></i> Certified & Senior Hair Stylists</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Hygienic & Sanitized Workstations</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Personalized Skin & Hair Consultation</li>
+                </ul>
+                <a href="#services" class="btn btn-dark">Discover Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">OUR SPECIALTIES</span>
+                <h2>Signature Salon Services</h2>
+                <p>Image ya card par click karke details, duration aur pricing dekhein.</p>
+            </div>
+
+            <div class="services-grid">
+
+                <!-- Service Card 1 -->
+                <div class="service-card" onclick="openServiceModal('Royal Signature Haircut', '₹499', '45 Mins', 'Isme detailed consultation, customized haircut, soothing head wash, scalp massage, aur blow-dry styling included hai.', 'https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=700&q=80')">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=700&q=80" alt="Haircut">
+                        <span class="price-tag">₹499</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>Royal Signature Haircut</h3>
+                        <p>Styling, Wash & Blow-Dry included</p>
+                        <button class="card-btn">View Price & Details <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="service-card" onclick="openServiceModal('Beard Styling & Spa', '₹299', '30 Mins', 'Precision beard shaping, hot towel steam, essential beard oil massage aur razor sharp finish.', 'https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=700&q=80')">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=700&q=80" alt="Beard Grooming">
+                        <span class="price-tag">₹299</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>Beard Styling & Spa</h3>
+                        <p>Hot Towel Steam & Oil Treatment</p>
+                        <button class="card-btn">View Price & Details <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="service-card" onclick="openServiceModal('24K Gold Glow Facial', '₹1,499', '60 Mins', 'Deep skin cleansing, natural 24K gold foil treatment, tan removal aur glowing hydra mask.', 'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=700&q=80')">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=700&q=80" alt="Facial">
+                        <span class="price-tag">₹1,499</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>24K Gold Glow Facial</h3>
+                        <p>Deep Cleansing & Tan Removal</p>
+                        <button class="card-btn">View Price & Details <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div class="service-card" onclick="openServiceModal('Keratin & Hair Spa', '₹1,999', '90 Mins', 'Protein enrichment, frizz-free smoothness treatment, intense conditioning for silky hair.', 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=700&q=80')">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=700&q=80" alt="Hair Spa">
+                        <span class="price-tag">₹1,999</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>Keratin & Intense Hair Spa</h3>
+                        <p>Frizz-Free Silky Smooth Finish</p>
+                        <button class="card-btn">View Price & Details <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Service Card 5 -->
+                <div class="service-card" onclick="openServiceModal('Global Hair Color & Highlights', '₹2,499', '120 Mins', 'Ammonia-free vibrant hair coloring, custom balayage or highlights with hair protection serum.', 'https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=700&q=80')">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=700&q=80" alt="Hair Color">
+                        <span class="price-tag">₹2,499</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>Global Color & Balayage</h3>
+                        <p>Ammonia-Free Premium Dye</p>
+                        <button class="card-btn">View Price & Details <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Service Card 6 -->
+                <div class="service-card" onclick="openServiceModal('Bridal & Groom Makeup', '₹4,999', '150 Mins', 'HD Airbrush makeup, hair extensions styling, saree/outfit draping & premium touch-ups.', 'https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=700&q=80')">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=700&q=80" alt="Bridal Makeup">
+                        <span class="price-tag">₹4,999</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>Bridal & Groom Makeup</h3>
+                        <p>HD Airbrush & Complete Draping</p>
+                        <button class="card-btn">View Price & Details <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Stylists Section -->
+    <section class="stylists-section" id="stylists">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">EXPERT TEAM</span>
+                <h2>Meet Our Master Stylists</h2>
+            </div>
+            <div class="stylists-grid">
+                <div class="stylist-card">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=500&q=80" alt="Stylist">
+                    <h3>Sophia Sharma</h3>
+                    <p>Senior Hair Director</p>
+                </div>
+                <div class="stylist-card">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=500&q=80" alt="Stylist">
+                    <h3>Alex Verma</h3>
+                    <p>Master Barber & Grooming Specialist</p>
+                </div>
+                <div class="stylist-card">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=500&q=80" alt="Stylist">
+                    <h3>Rohan Kapoor</h3>
+                    <p>Skin & Hydra-Facial Expert</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section class="booking-section" id="booking">
+        <div class="container">
+            <div class="booking-box grid-2">
+                <div class="booking-text">
+                    <span class="sub-title" style="color: #d4af37;">RESERVE YOUR SPOT</span>
+                    <h2>Book An Online Appointment</h2>
+                    <p>Apna pasandida slot choose karein aur salon me bina kisi waiting time ke VIP treatment payein.</p>
+                    <div class="contact-mini">
+                        <p><i class="fa-solid fa-phone gold-text"></i> Helpline: +91 98765 43210</p>
+                        <p><i class="fa-solid fa-clock gold-text"></i> Open: 09:00 AM - 09:00 PM (Mon-Sun)</p>
+                    </div>
+                </div>
+                <form class="booking-form" onsubmit="handleBooking(event)">
+                    <div class="form-group">
+                        <input type="text" placeholder="Full Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Mobile Number" required>
+                    </div>
+                    <div class="form-group">
+                        <select required>
+                            <option value="">Select Service</option>
+                            <option value="haircut">Royal Signature Haircut (₹499)</option>
+                            <option value="beard">Beard Styling & Spa (₹299)</option>
+                            <option value="facial">24K Gold Glow Facial (₹1,499)</option>
+                            <option value="spa">Keratin & Intense Hair Spa (₹1,999)</option>
+                            <option value="color">Global Color & Balayage (₹2,499)</option>
+                        </select>
+                    </div>
+                    <div class="form-group grid-2-inner">
+                        <input type="date" required>
+                        <input type="time" required>
+                    </div>
+                    <button type="submit" class="btn btn-gold btn-full">Confirm Booking Request</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container grid-2">
+            <div class="contact-info">
+                <span class="sub-title">GET IN TOUCH</span>
+                <h2>Visit Our Luxury Lounge</h2>
+                <div class="info-item">
+                    <i class="fa-solid fa-location-dot gold-text"></i>
+                    <div>
+                        <h4>Address:</h4>
+                        <p>Plot No. 45, Luxury Galleria, MG Road, Connaught Place, New Delhi - 110001</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-envelope gold-text"></i>
+                    <div>
+                        <h4>Email Us:</h4>
+                        <p>appointments@luxecuts.com</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-phone gold-text"></i>
+                    <div>
+                        <h4>Call Us:</h4>
+                        <p>+91 98765 43210 / 011-23456789</p>
+                    </div>
+                </div>
+            </div>
+            <div class="map-box">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3501.996773347596!2d77.2167213!3d28.632742!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd37b741d057%3A0xc28903e19a4e8d38!2sConnaught%20Place%2C%20New%20Delhi!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin" width="100%" height="320" style="border:0; border-radius: 10px;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <a href="#home" class="logo"><i class="fa-solid fa-scissors gold-text"></i> LUXE <span>&</span> CUTS</a>
+                <p>Delivering premium grooming experiences with unmatched artistry and care.</p>
+            </div>
+            <div class="footer-links">
+                <a onclick="openPolicyModal('about_full')">About Us</a>
+                <a onclick="openPolicyModal('privacy')">Privacy Policy</a>
+                <a onclick="openPolicyModal('disclaimer')">Disclaimer</a>
+                <a onclick="openPolicyModal('terms')">Terms & Conditions</a>
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 LUXE & CUTS Unisex Salon. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Service Details Modal (Popup) -->
+    <div class="modal" id="serviceModal">
+        <div class="modal-dialog">
+            <span class="close-modal" onclick="closeModal('serviceModal')">&times;</span>
+            <img id="modalImg" src="" alt="Service" class="modal-banner">
+            <div class="modal-body">
+                <span class="badge" id="modalTime">30 Mins</span>
+                <h2 id="modalTitle">Service Title</h2>
+                <div class="modal-price" id="modalPrice">₹000</div>
+                <p id="modalDesc">Detailed description goes here...</p>
+                <a href="#booking" onclick="closeModal('serviceModal')" class="btn btn-gold btn-full">Book This Treatment</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Policy Modal -->
+    <div class="modal" id="policyModal">
+        <div class="modal-dialog">
+            <span class="close-modal" onclick="closeModal('policyModal')">&times;</span>
+            <div class="modal-body">
+                <h2 id="policyTitle" style="margin-bottom: 15px;">Policy Title</h2>
+                <div id="policyContent" style="color: #bbb; line-height: 1.7; font-size: 0.95rem;"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
