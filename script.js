@@ -62,9 +62,32 @@ window.onclick = function(event) {
     }
 }
 
-// Booking Form Handler
+// Booking Form Handler - Direct WhatsApp Message
 function handleBooking(e) {
     e.preventDefault();
-    alert('Thank you! Aapka booking request receive ho gaya hai. Hamari team jaldi hi aapko call/WhatsApp par confirm karegi.');
+
+    // Form inputs se data nikalna
+    const inputs = e.target.querySelectorAll('input, select');
+    const name = inputs[0].value;
+    const phone = inputs[1].value;
+    const service = inputs[2].options[inputs[2].selectedIndex].text;
+    const date = inputs[3].value;
+    const time = inputs[4].value;
+
+    // Aapka WhatsApp Number (Country code 91 ke sath)
+    const mySalonNumber = "919135766040"; // <-- YAHAN APNA 10-DIGIT NUMBER DAALEIN
+
+    // WhatsApp Message Text
+    const message = `*New Booking Request!*%0A%0A` +
+                    `*Name:* ${encodeURIComponent(name)}%0A` +
+                    `*Phone:* ${encodeURIComponent(phone)}%0A` +
+                    `*Service:* ${encodeURIComponent(service)}%0A` +
+                    `*Date:* ${encodeURIComponent(date)}%0A` +
+                    `*Time:* ${encodeURIComponent(time)}`;
+
+    // Customer ko WhatsApp par redirect karna
+    const whatsappURL = `https://wa.me/${mySalonNumber}?text=${message}`;
+    window.open(whatsappURL, '_blank');
+
     e.target.reset();
 }
